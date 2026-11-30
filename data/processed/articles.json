@@ -48704,5 +48704,53 @@
     "priority": "normal",
     "enrich_content": "",
     "enrich_source": ""
+  },
+  "3f3f8fb3a440dfd7e033bd547a612690": {
+    "id": "3f3f8fb3a440dfd7e033bd547a612690",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "ニトリHD/5月上旬着工目指す/三鷹・調布のモール5.6万㎡",
+    "url": "https://www.kensetsunews.com/archives/1315303",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-11-30T07:24:14.181056+00:00",
+    "summary": "ニトリHD/5月上旬着工目指す/三鷹・調布のモール5.6万㎡",
+    "content": "",
+    "content_hash": "9aef3d4e70169131",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "f23f139a66826ef4d4da3a7671cc15c7": {
+    "id": "f23f139a66826ef4d4da3a7671cc15c7",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "目黒区/12月2日まで参加受付/鷹番小複合施設機械設備を再公…",
+    "url": "https://www.kensetsunews.com/archives/1315310",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-11-30T07:24:15.264164+00:00",
+    "summary": "目黒区/12月2日まで参加受付/鷹番小複合施設機械設備を再公…",
+    "content": "",
+    "content_hash": "b349f40f7cef199c",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
   }
 }
