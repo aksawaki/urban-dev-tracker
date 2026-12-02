@@ -48955,5 +48955,141 @@
     "priority": "high",
     "enrich_content": "",
     "enrich_source": ""
+  },
+  "b3e9f03a6c3b4817599eacc9701a8d51": {
+    "id": "b3e9f03a6c3b4817599eacc9701a8d51",
+    "source_id": "kensetsunews_p2",
+    "source_name": "建設通信新聞 新着ニュース p2",
+    "title": "東京・江戸川区で8500㎡の既存施設解体進む 最終更新 | 2026/12/02 16:02 【速報】 …",
+    "url": "https://www.kensetsunews.com/sokuho/1317454",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-02T20:57:17.739974+00:00",
+    "summary": "東京・江戸川区で8500㎡の既存施設解体進む 最終更新 | 2026/12/02 16:02 【速報】 …",
+    "content": "",
+    "content_hash": "b5052e85ccdab21e",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "c6aeb840779b3bc4d867efd7d18f585e": {
+    "id": "c6aeb840779b3bc4d867efd7d18f585e",
+    "source_id": "kensetsunews_p2",
+    "source_name": "建設通信新聞 新着ニュース p2",
+    "title": "東京・中野サンプラザ再開発、ホールを大幅縮小へ 最終更新 | 2026/12/02 16:40 【速報】 東京都中野区は、中野サンプラザを含む中野駅新北口駅前エリア再整備事業の再検討状況を公表した。…",
+    "url": "https://www.kensetsunews.com/sokuho/1317455",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-02T20:57:18.846407+00:00",
+    "summary": "東京・中野サンプラザ再開発、ホールを大幅縮小へ 最終更新 | 2026/12/02 16:40 【速報】 東京都中野区は、中野サンプラザを含む中野駅新北口駅前エリア再整備事業の再検討状況を公表した。…",
+    "content": "",
+    "content_hash": "c082b63538b55a91",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "a741851319a6cdfbf4f516b7209bb6e2": {
+    "id": "a741851319a6cdfbf4f516b7209bb6e2",
+    "source_id": "kensetsunews_p2",
+    "source_name": "建設通信新聞 新着ニュース p2",
+    "title": "東京・六本木のロアビル、年内に解体着手　大型再開発の区域内 最終更新 | 2026/12/02 17:33 【速報】 ＫＴ六本木インベストメント特定目的会社は、東京都港区で「六本木共同ビル（ロアビル）」を解体す…",
+    "url": "https://www.kensetsunews.com/sokuho/1317458",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-02T20:57:19.980126+00:00",
+    "summary": "東京・六本木のロアビル、年内に解体着手　大型再開発の区域内 最終更新 | 2026/12/02 17:33 【速報】 ＫＴ六本木インベストメント特定目的会社は、東京都港区で「六本木共同ビル（ロアビル）」を解体す…",
+    "content": "",
+    "content_hash": "4fd955c45f7bf0b1",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "ca6e96029f8d4b976eeaf54afa8eaf15": {
+    "id": "ca6e96029f8d4b976eeaf54afa8eaf15",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "中野駅新北口再開発/事業手法を再検討/サンプラザ規模も精査/…",
+    "url": "https://www.kensetsunews.com/archives/1317545",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-02T21:00:04.228593+00:00",
+    "summary": "中野駅新北口再開発/事業手法を再検討/サンプラザ規模も精査/…",
+    "content": "",
+    "content_hash": "d839e93ed5d3360a",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "21b3a50c03893a8f5914fc08e7f6c26d": {
+    "id": "21b3a50c03893a8f5914fc08e7f6c26d",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "江戸川区で8000㎡解体/ファーストコーポ/完了は27年9月",
+    "url": "https://www.kensetsunews.com/archives/1317549",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-02T21:00:06.481481+00:00",
+    "summary": "江戸川区で8000㎡解体/ファーストコーポ/完了は27年9月",
+    "content": "",
+    "content_hash": "45bf7bf50d5377a4",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "970a1eac677c344915b742fb8ad12041": {
+    "id": "970a1eac677c344915b742fb8ad12041",
+    "source_id": "kensetsunews_kansai",
+    "source_name": "建設通信新聞 関西",
+    "title": "旧日本真珠会館建替でメディア説明会/東京建物と日本真珠輸出組…",
+    "url": "https://www.kensetsunews.com/archives/1317656",
+    "area": "大阪市",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関西",
+      "大阪",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-02T21:03:20.271148+00:00",
+    "summary": "旧日本真珠会館建替でメディア説明会/東京建物と日本真珠輸出組…",
+    "content": "",
+    "content_hash": "d954b45182f7a0c4",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
   }
 }
