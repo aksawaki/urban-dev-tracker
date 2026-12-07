@@ -49383,5 +49383,74 @@
     "priority": "normal",
     "enrich_content": "",
     "enrich_source": ""
+  },
+  "7fd9821894f5f589e59c5476c3ef6e44": {
+    "id": "7fd9821894f5f589e59c5476c3ef6e44",
+    "source_id": "kensetsunews_sokuho",
+    "source_name": "建設通信新聞 新着ニュース",
+    "title": "三菱地所が東京・新木場に1.5万㎡のアリーナ、施工は佐藤工業 最終更新 | 2026/12/07 16:17 【速報】 三菱地所は、東京都江東区に「（仮称）ＳＫ１アリーナ」を計画している。設計は梓設計、施工は佐藤…",
+    "url": "https://www.kensetsunews.com/sokuho/1319250",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-07T07:17:56.092176+00:00",
+    "summary": "三菱地所が東京・新木場に1.5万㎡のアリーナ、施工は佐藤工業 最終更新 | 2026/12/07 16:17 【速報】 三菱地所は、東京都江東区に「（仮称）ＳＫ１アリーナ」を計画している。設計は梓設計、施工は佐藤…",
+    "content": "",
+    "content_hash": "b9dad9c870b97231",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "e06005e63185fd6952b96b91350df416": {
+    "id": "e06005e63185fd6952b96b91350df416",
+    "source_id": "kensetsunews_p3",
+    "source_name": "建設通信新聞 新着ニュース p3",
+    "title": "東京・墨田区にマンション、来年3月着工 最終更新 | 2026/12/07 13:12 【速報】 …",
+    "url": "https://www.kensetsunews.com/sokuho/1319064",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-07T07:18:23.764932+00:00",
+    "summary": "東京・墨田区にマンション、来年3月着工 最終更新 | 2026/12/07 13:12 【速報】 …",
+    "content": "",
+    "content_hash": "679ca2a9f67b5fa1",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "418b37d53da3f4a2e9d8020eb585a62a": {
+    "id": "418b37d53da3f4a2e9d8020eb585a62a",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "整備計画を見直し/三原台二丁目 重度障害者支援拠点/練馬区",
+    "url": "https://www.kensetsunews.com/archives/1318681",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-07T07:20:56.515850+00:00",
+    "summary": "整備計画を見直し/三原台二丁目 重度障害者支援拠点/練馬区",
+    "content": "",
+    "content_hash": "15e35e28aa61be70",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
   }
 }
