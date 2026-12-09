@@ -49746,5 +49746,74 @@
     "priority": "normal",
     "enrich_content": "",
     "enrich_source": ""
+  },
+  "1d66cd20cc0f24948a85c68757244c02": {
+    "id": "1d66cd20cc0f24948a85c68757244c02",
+    "source_id": "kensetsunews_sokuho",
+    "source_name": "建設通信新聞 新着ニュース",
+    "title": "東京・千代田区の富士見二丁目3番地区再開発、Ｂ敷地施設は29年7月着工 最終更新 | 2026/12/09 16:47 【速報】 …",
+    "url": "https://www.kensetsunews.com/sokuho/1320393",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-09T10:37:30.263849+00:00",
+    "summary": "東京・千代田区の富士見二丁目3番地区再開発、Ｂ敷地施設は29年7月着工 最終更新 | 2026/12/09 16:47 【速報】 …",
+    "content": "",
+    "content_hash": "c683294a6bc7cf09",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "1fcfc3ef56e0445944bd600554ff9538": {
+    "id": "1fcfc3ef56e0445944bd600554ff9538",
+    "source_id": "kensetsunews_p3",
+    "source_name": "建設通信新聞 新着ニュース p3",
+    "title": "ゲットワークス、地下埋設型データセンターを着工 最終更新 | 2026/12/09 16:28 【速報】 ゲットワークス（東京都千代田区、中澤秀則社長）は、東日本エリアで地下埋設方式によるデータセン…",
+    "url": "https://www.kensetsunews.com/sokuho/1320380",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-09T10:37:56.410313+00:00",
+    "summary": "ゲットワークス、地下埋設型データセンターを着工 最終更新 | 2026/12/09 16:28 【速報】 ゲットワークス（東京都千代田区、中澤秀則社長）は、東日本エリアで地下埋設方式によるデータセン…",
+    "content": "",
+    "content_hash": "5dc13626c8746cb3",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "f78b5021824821687d7399d3fc6a3172": {
+    "id": "f78b5021824821687d7399d3fc6a3172",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "UR/参加表明12月22日まで/豊島区の密集市街地基本計画検…",
+    "url": "https://www.kensetsunews.com/archives/1319917",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-09T10:40:27.189200+00:00",
+    "summary": "UR/参加表明12月22日まで/豊島区の密集市街地基本計画検…",
+    "content": "",
+    "content_hash": "98cc9b1ace5c0234",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
   }
 }
