@@ -51016,5 +51016,119 @@
     "priority": "normal",
     "enrich_content": "",
     "enrich_source": ""
+  },
+  "3435de652d1097ad0774f7f911d964e9": {
+    "id": "3435de652d1097ad0774f7f911d964e9",
+    "source_id": "kensetsunews_sokuho",
+    "source_name": "建設通信新聞 新着ニュース",
+    "title": "東京・千代田区にマンション・事務所、来年3月着工 最終更新 | 2026/12/21 12:19 【速報】 …",
+    "url": "https://www.kensetsunews.com/sokuho/1324802",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-21T04:51:59.340752+00:00",
+    "summary": "東京・千代田区にマンション・事務所、来年3月着工 最終更新 | 2026/12/21 12:19 【速報】 …",
+    "content": "",
+    "content_hash": "89ce8ea631772afe",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "09cbbe0a86fbaf94b7566d359afa524d": {
+    "id": "09cbbe0a86fbaf94b7566d359afa524d",
+    "source_id": "kensetsunews_sokuho",
+    "source_name": "建設通信新聞 新着ニュース",
+    "title": "10.8万㎡の渋谷・神南一丁目再開発、29年度着工へ 最終更新 | 2026/12/21 11:59 【速報】 神南一丁目地区市街地再開発準備組合（東京都渋谷区）による「（仮称）神南一丁目地区第一種市街地…",
+    "url": "https://www.kensetsunews.com/sokuho/1324947",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-21T04:52:00.476337+00:00",
+    "summary": "10.8万㎡の渋谷・神南一丁目再開発、29年度着工へ 最終更新 | 2026/12/21 11:59 【速報】 神南一丁目地区市街地再開発準備組合（東京都渋谷区）による「（仮称）神南一丁目地区第一種市街地…",
+    "content": "",
+    "content_hash": "c4eee38c97e898ed",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "469d265105edc694f8f267f581cae1eb": {
+    "id": "469d265105edc694f8f267f581cae1eb",
+    "source_id": "kensetsunews_p2",
+    "source_name": "建設通信新聞 新着ニュース p2",
+    "title": "横浜市、山下ふ頭の再開発で事業計画 最終更新 | 2026/12/21 09:28 カテゴリーなし 横浜市は、約４７ヘクタールの山下ふ頭（中区山下町２７７―１ほか）再開発に向け、事業計画を策定…",
+    "url": "https://www.kensetsunews.com/sokuho/1324382",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-21T04:52:08.586538+00:00",
+    "summary": "横浜市、山下ふ頭の再開発で事業計画 最終更新 | 2026/12/21 09:28 カテゴリーなし 横浜市は、約４７ヘクタールの山下ふ頭（中区山下町２７７―１ほか）再開発に向け、事業計画を策定…",
+    "content": "",
+    "content_hash": "a8ac5afd3fc3b2b1",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "e9aae1851ae685df17e415344353ecf8": {
+    "id": "e9aae1851ae685df17e415344353ecf8",
+    "source_id": "kensetsunews_p2",
+    "source_name": "建設通信新聞 新着ニュース p2",
+    "title": "日テレの二番町再開発6.4万㎡、竹中で設計進む 最終更新 | 2026/12/18 16:51 【速報】 日本テレビ放送網が東京都千代田区で計画する「（仮称）二番町再開発計画」の概要が明らかになった…",
+    "url": "https://www.kensetsunews.com/sokuho/1324381",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-21T04:52:09.688847+00:00",
+    "summary": "日テレの二番町再開発6.4万㎡、竹中で設計進む 最終更新 | 2026/12/18 16:51 【速報】 日本テレビ放送網が東京都千代田区で計画する「（仮称）二番町再開発計画」の概要が明らかになった…",
+    "content": "",
+    "content_hash": "1729cb918d6bb1a8",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "085c9c9b0842217a3e083543bb0d8e5c": {
+    "id": "085c9c9b0842217a3e083543bb0d8e5c",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "相模原市/整備費は79億見込む/新スケート場整備計画案",
+    "url": "https://www.kensetsunews.com/archives/1324649",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-21T04:55:10.757570+00:00",
+    "summary": "相模原市/整備費は79億見込む/新スケート場整備計画案",
+    "content": "",
+    "content_hash": "9a95eb67902a5e73",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
   }
 }
