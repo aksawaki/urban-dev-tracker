@@ -51130,5 +51130,95 @@
     "priority": "normal",
     "enrich_content": "",
     "enrich_source": ""
+  },
+  "806ded7dd3901c97958e5fff74e1c463": {
+    "id": "806ded7dd3901c97958e5fff74e1c463",
+    "source_id": "kensetsunews_p3",
+    "source_name": "建設通信新聞 新着ニュース p3",
+    "title": "東京・品川区にマンション、来年9月着工 最終更新 | 2026/12/21 16:39 【速報】 …",
+    "url": "https://www.kensetsunews.com/sokuho/1319459",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "市街地再開発"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-22T06:07:12.191753+00:00",
+    "summary": "東京・品川区にマンション、来年9月着工 最終更新 | 2026/12/21 16:39 【速報】 …",
+    "content": "",
+    "content_hash": "51b91ac6c28f445f",
+    "priority": "high",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "11177045067b532893387a18b6162942": {
+    "id": "11177045067b532893387a18b6162942",
+    "source_id": "seibu_news",
+    "source_name": "西武鉄道 ニュースリリース",
+    "title": "スキー場もPASMOでおトク！スマイルリンクキャンペーン実施！",
+    "url": "https://www.seiburailway.jp/newsroom/news/pasmo/20261224cp",
+    "area": "豊島区",
+    "tags": [
+      "西武",
+      "池袋",
+      "再開発"
+    ],
+    "published_at": "2026年12月24日",
+    "fetched_at": "2026-12-22T06:09:30.270480+00:00",
+    "summary": "SEIBU PRINCE CLUB SEIBU PRINCE CLUB 期間中、対象のスキー場にてスマイルリンク登録したPASMOで110円（税込）以上お支払いすると、1決済につき30ポイントプレゼント！ この冬はPASMOを持ってスキー場へ出かけよう！ [キャンペーン期間] 2026年12月24日(木)～2027年2月28日(日) [キャンペーン対象スキー場] ・富良野スキー場 ・雫石スキー場 ・軽井沢プリンスホテルスキー場 ・苗場スキー場 ・かぐらスキー場 ・六日町 八海山スキー場 ・志賀高原 焼額山スキー場 ・万座温泉スキー場 ・妙高 杉ノ原スキー場 ※一部対象外店舗がございます。 ※対",
+    "content": "SEIBU PRINCE CLUB SEIBU PRINCE CLUB 期間中、対象のスキー場にてスマイルリンク登録したPASMOで110円（税込）以上お支払いすると、1決済につき30ポイントプレゼント！ この冬はPASMOを持ってスキー場へ出かけよう！ [キャンペーン期間] 2026年12月24日(木)～2027年2月28日(日) [キャンペーン対象スキー場] ・富良野スキー場 ・雫石スキー場 ・軽井沢プリンスホテルスキー場 ・苗場スキー場 ・かぐらスキー場 ・六日町 八海山スキー場 ・志賀高原 焼額山スキー場 ・万座温泉スキー場 ・妙高 杉ノ原スキー場 ※一部対象外店舗がございます。 ※対象店舗は下記デザインのキャンペーンPOPが目印です。 ※30ポイントはご利用日より2週間ほどで進呈予定です。 ※スキー場の営業情報は各スキー場のホームページをご確認ください。 プリンススノーリゾーツ情報はこちらをチェック！ SEIBU PRINCE CLUBのマイページにPASMOの番号を登録するだけで、西武鉄道の駅ナカ・コンビニ「トモニー」や駅構内の飲料自動販売機、麺類券売機などのスマイルリンク加盟店でのPASMO利用でSEIBU Smile POINTが貯まります。さらに、西武線・西武バスの利用でもSEIBU Smile POINTが貯まります。 SEIBU スマイルリンクサービス詳細はこちらをチェック！",
+    "content_hash": "52cde0aa367aaa9d",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "a02c6c783847b49686f969d6c0949d5a": {
+    "id": "a02c6c783847b49686f969d6c0949d5a",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "府中市/新庁舎建替えが完了/1月4日全面稼働/にぎわい創出の…",
+    "url": "https://www.kensetsunews.com/archives/1325087",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-22T06:09:51.914091+00:00",
+    "summary": "府中市/新庁舎建替えが完了/1月4日全面稼働/にぎわい創出の…",
+    "content": "",
+    "content_hash": "9a87ab6a41a91453",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
+  },
+  "34d5eacb64b948d38754a41efd24742a": {
+    "id": "34d5eacb64b948d38754a41efd24742a",
+    "source_id": "kensetsunews_kanto",
+    "source_name": "建設通信新聞 関東甲信越",
+    "title": "東京都建設局/参加表明1月18日まで/瑞江葬儀所火葬炉棟設計…",
+    "url": "https://www.kensetsunews.com/archives/1325090",
+    "area": "全国",
+    "tags": [
+      "建設通信",
+      "再開発",
+      "関東",
+      "着工",
+      "竣工",
+      "組合設立"
+    ],
+    "published_at": null,
+    "fetched_at": "2026-12-22T06:09:53.088011+00:00",
+    "summary": "東京都建設局/参加表明1月18日まで/瑞江葬儀所火葬炉棟設計…",
+    "content": "",
+    "content_hash": "aadd101675112471",
+    "priority": "normal",
+    "enrich_content": "",
+    "enrich_source": ""
   }
 }
